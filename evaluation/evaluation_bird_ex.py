@@ -6,7 +6,7 @@ import argparse
 import sqlite3
 import multiprocessing as mp
 from func_timeout import func_timeout, FunctionTimedOut
-from evaluation.clean import clean_and_process_sql
+from evaluation.clean_output import clean_and_process_sql
 
 
 def replace_multiple_spaces(text):

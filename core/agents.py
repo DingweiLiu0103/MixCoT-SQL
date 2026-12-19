@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
 import concurrent
+import json
 import re
 from concurrent.futures import ThreadPoolExecutor
 from functools import partial
 from func_timeout import func_set_timeout, FunctionTimedOut
-from core.random_schema import *
 from core.utils import  parse_sql_from_string, add_prefix, load_json_file, extract_world_info, is_email, \
     is_valid_date_column
 from core.const import *
