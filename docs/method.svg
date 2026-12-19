@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 322" width="1060" height="322" role="img" aria-labelledby="title desc">
+  <title id="title">MixCoT-SQL generation and refinement</title>
+  <desc id="desc">A question and schema feed three prompts. Ranked SQL candidates are compared and the selected query is executed. Errors or empty results can trigger repair and a new generation round.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#537296"/></marker>
+    <marker id="back" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#087967"/></marker>
+    <style>
+      text { font-family: Arial, 'Liberation Sans', sans-serif; text-anchor: middle; fill: #152d4d }
+      .label { font-size: 14px; font-weight: 700; letter-spacing: 1.5px; fill: #486687 }
+      .title { font-size: 19px; font-weight: 700 }
+      .body { font-size: 17px; fill: #425d7b }
+      .path { font-size: 18px; fill: #204a94; font-weight: 600 }
+      .return { fill: #086d5e; font-size: 17px; font-weight: 600 }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1058" height="320" rx="18" fill="#f6f9fd" stroke="#d1dfef"/>
+  <g class="label">
+    <text x="117" y="38" class="label">INPUT</text>
+    <text x="383" y="38" class="label">MIXED REASONING</text>
+    <text x="677" y="38" class="label">SELECTION</text>
+    <text x="928" y="38" class="label">REFINEMENT</text>
+  </g>
+  <g stroke="#537296" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M208 146H263"/>
+    <path d="M228 146V92Q228 82 238 82H263"/>
+    <path d="M228 146V200Q228 210 238 210H263"/>
+    <path d="M498 146H562"/>
+    <path d="M498 82H525Q535 82 535 92V126Q535 133 544 133H562"/>
+    <path d="M498 210H525Q535 210 535 200V166Q535 159 544 159H562"/>
+    <path d="M786 146H826"/>
+  </g>
+  <g fill="#fff" stroke="#c5d5e7" stroke-width="1.5">
+    <rect x="26" y="86" width="182" height="120" rx="12"/>
+    <rect x="568" y="69" width="218" height="154" rx="12"/>
+    <rect x="832" y="69" width="192" height="154" rx="12"/>
+  </g>
+  <text x="117" y="120" class="title">Question</text>
+  <text x="117" y="151" class="body">Table schemas</text>
+  <text x="117" y="178" class="body">Foreign keys</text>
+  <g fill="#e8f0ff" stroke="#b6cdf6" stroke-width="1.5">
+    <rect x="269" y="58" width="229" height="48" rx="10"/>
+    <rect x="269" y="122" width="229" height="48" rx="10"/>
+    <rect x="269" y="186" width="229" height="48" rx="10"/>
+  </g>
+  <text x="383" y="88" class="path">Decomposition</text>
+  <text x="383" y="152" class="path">Query planning</text>
+  <text x="383" y="216" class="path">SQL-like reasoning</text>
+  <text x="677" y="105" class="title">Rank candidates</text>
+  <text x="677" y="131" class="body">Embedding similarity</text>
+  <path d="M588 146H766M852 146H1004" stroke="#cfdbeb"/>
+  <text x="677" y="176" class="title">Compare pairs</text>
+  <text x="677" y="201" class="body">LLM voting</text>
+  <text x="928" y="105" class="title">Execute SQL</text>
+  <text x="928" y="131" class="body">SQLite</text>
+  <text x="928" y="176" class="title">Check results</text>
+  <text x="928" y="201" class="body">Return or repair</text>
+  <path d="M928 224V269Q928 281 916 281H396Q384 281 384 269V241" stroke="#087967" stroke-width="2" stroke-dasharray="6 4" fill="none" marker-end="url(#back)"/>
+  <rect x="434" y="262" width="446" height="38" rx="19" fill="#def4ee"/>
+  <text x="657" y="287" class="return">Retry with feedback on errors or empty results</text>
+</svg>

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use MixCoT-SQL in your research, please cite the IEEE BigData 2025 paper."
+title: MixCoT-SQL
+type: software
+authors:
+  - name: MixCoT-SQL contributors
+repository-code: "https://github.com/DingweiLiu0103/MixCoT-SQL"
+license: Apache-2.0
+preferred-citation:
+  type: conference-paper
+  title: "MixCoT-SQL: A User-Adaptive Text-to-SQL Framework Based on Mixed Chain-of-Thought and Result Reflection Refinement"
+  authors:
+    - family-names: Liu
+      given-names: Dingwei
+    - family-names: Wang
+      given-names: Yan
+    - family-names: Tian
+      given-names: Yuxuan
+    - family-names: Zeng
+      given-names: Zhiqiang
+    - family-names: Liu
+      given-names: Su
+    - family-names: Zheng
+      given-names: Weipeng
+    - family-names: Xiao
+      given-names: Yufeng
+  collection-title: "2025 IEEE International Conference on Big Data (BigData)"
+  year: 2025
+  start: 6343
+  end: 6352
+  doi: "10.1109/BigData66926.2025.11400955"
